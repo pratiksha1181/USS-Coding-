@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul>    
+
+        <li>
+    
+          Coffee
+    
+          <ul>
+    
+            <li>Cappuccino</li>
+    
+            <li>Americano</li>
+    
+            <li>Espresso</li>
+    
+          </ul>
+    
+        </li>
+    
+        <li>
+    
+          Tea
+    
+          <ul>
+    
+            <li>Milk Tea</li>
+    
+            <li>Black Tea</li>
+    
+          </ul>
+    
+        </li>
+    
+        <li>Milk</li>
+        </ul>
+
+
+
+        <ul type="disc">
+
+          <li>Apple</li>
+         
+           <li>Mango</li>
+         
+           <li>Orange</li>
+         
+           <li>Banana</li>
+         
+         </ul>
+
+
+         <ol type="I">
+
+          <li>
+        
+            Chapter 1
+        
+            <ol type="a">
+        
+              <li>Lesson 1</li>
+        
+              <li>Lesson 2</li>
+        
+            </ol>
+        
+          </li>
+        
+          <li>
+        
+            Chapter 2
+        
+            <ol type="a">
+        
+              <li>Lesson 1</li>
+        
+              <li>Lesson 2</li>
+        
+              <li>Lesson 3</li>
+        
+            </ol>
+        
+          </li>
+        
+          <li>
+        
+            Chapter 3
+        
+            <ol type="a">
+        
+              <li>Lesson 1</li>
+        
+            </ol>
+        
+          </li>
+        
+        </ol>
+        
+        In the above example, you can see we have added an ordered list inside another ordered list.
+        
+        In this case, the list item of the outer ordered list also includes an ordered list.
+        
+        Similarly, we can also mix list types while nesting and add an unordered list inside the ordered list. For example,
+        
+        <ol>
+        
+          <li>
+        
+            Prepare the ingredients.
+        
+            <ul>
+        
+              <li>Eggs</li>
+        
+              <li>Salt</li>
+        
+              <li>Butter</li>
+        
+            </ul>
+        
+          </li>
+        
+          <li>
+        
+            Mix the ingredients and cook on a low flame. 
+        
+          </li>
+        
+          <li>
+        
+            Serve hot with garnish. You can use
+        
+            <ul>
+        
+              <li>Chives</li>
+        
+              <li>Bacon</li>
+        
+              <li>Coriander</li>
+        
+            </ul>
+        
+          </li>
+        
+        </ol>
+        
+        <p>Use the</p>
+
+<p> 
+  
+  br tag</p>
+
+<p> to create line breaks in text.</p><p>Use the</p>
+
+<p> br tag</p>
+
+<p> to create line breaks in text.</p>
+
+<p>Roses are red</p>
+
+  <p>Violets are blue</p>
+
+  <p>HTML is Fun</p>
+
+  <p>and so are You!</p>
+
+  
+
+ <p>
+
+    Roses are red <br>
+
+    Violets are blue <br>
+
+    HTML is fun <br>
+
+    and so are You!
+
+  </p>
+
+
+  <pre>
+
+    This    Text will 
+  
+    be shown   exactly 
+  
+        as it   is written.
+  
+  </pre>
+  
+  
+
+  
+  <pre>
+
+    let inviteFunction = async (invite) => {
+
+    let response = await fetch("/invite", {
+
+      method: "POST",
+
+      headers: getHeaders(),
+
+      body: JSON.stringify(invite),
+
+    });
+
+    let data = await response.json();
+
+    if (response.ok) return data;
+
+    throw new Error(data);
+
+  }
+
+</pre>
+
+
+Here we can see that using the HTML <pre> tag is a great way to display code in our HTML articles. It preserves the white spaces, making code more readable.
+
+In Contrast, if we use a <p> tag, the output would appear as below.
+
+<p>
+
+    let inviteFunction = async (invite) => {
+
+    let response = await fetch("/invite", {
+
+      method: "POST",
+
+      headers: getHeaders(),
+
+      body: JSON.stringify(invite),
+
+    });
+
+    let data = await response.json();
+
+    if (response.ok) return data;
+
+    throw new Error(data);
+
+  }
+
+</p>
+
+
+<h2>Physics</h2>
+
+<p>Physics is the natural science that studies matter, its fundamental constituents, its motion and behavior through space and time, and the related entities of energy and force. </p>
+
+<hr>
+
+<h2>Chemistry</h2>
+
+<p>Chemistry is the branch of science that deals with the properties, composition, and structure of elements and compounds, how they can change, and the energy that is released or absorbed when they change.</p>
+
+
+
+<p>This is how <span style="border: 1px solid black">span</span> works. </p>
+
+
+<p> The following spans will be inline; <span style="border: 1px solid black">Span 1</span> and <span style="border: 1px solid black">Span 2</span>.</p>
+
+<p style="border: 1px solid black">This is how block elements works. </p>
+
+
+<p style="border: 1px solid black">Paragraphs are</p> <p style="border: 1px solid black">Block Elements.</p>
+
+<a href="https://www.programiz.com/swift-programming/continue-statement"> Swift Continue Statement </a>
+
+<a href="https://www.programiz.com">
+
+	<img src="programiz-logo.png" alt="Programiz Logo">
+
+</a>
+
+
+
+
+         
+         
+</body>
+</html>

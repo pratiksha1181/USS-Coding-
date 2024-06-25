@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       body{background-color: yellow;} 
+       input{background-color: palevioletred; }
+       .left{width:50%;border:1px solid blue}
+       .right{ width:70%;border:1px }
+    </style>
+</head>
+<body>
+    <div class="main">
+    <div class="left">
+    <div class="right">
+    <form>
+        <label>name</label>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+        <input type="name" pattern="^[a-z]" placeholder="enter your name"><br>
+        <label>class</label>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+        <input type="class" placeholder="enter your class"><br>
+        <label>phone no</label>&nbsp&nbsp
+        <input type="phone no" placeholder="enter your phone no"><br>
+        <label>email</label>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+        <input type="email" placeholder="enter your email"><br>
+        <label>password</label>&nbsp&nbsp
+        <input type="password" placeholder="enter your password"><br>
+        <label>city</label>
+        <select>
+            <option>nanded</option>
+            <option>tamsha</option>
+            <option>bhokar</option>
+        </select><br>
+        <label>book</label>
+        <input type="checkbox">biology
+        <input type="checkbox">chemistry
+        <input type="checkbox">physics<br>
+        <label for="date"> select a ndate</label>
+        <input type="date" id="date" name="date" min="12-01-2023" max="12-02-2024" value="14-02-2023" required><br>
+        <input type="submit" value="submit">&nbsp&nbsp&nbsp
+        <input type="reset" value="reset">
+    </form>
+    </div>
+     </div>   
+    </div>
+</body>
+</html>
